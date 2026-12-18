@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://example.com/MusicPlayer.apk",
-  "message": "New features and bug fixes"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://example.com/music-player.apk",
+  "message": "●  Optimized interaction | ●  Improved app performance | ●  Fixed minor bugs | ●  Better user experience"
 }
